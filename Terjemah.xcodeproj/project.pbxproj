@@ -1,0 +1,335 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1F4ADDFD18B27AC87C52111F /* TranslationPopupController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A26A48E52DA50B2477062ECF /* TranslationPopupController.swift */; };
+		48F45CF5EAA6D0972C6237ED /* ServerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E36E3D361B1E65DCBB0B75F0 /* ServerManager.swift */; };
+		86C892AD6272C252F3A04676 /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59416CB5CE8F810D82CD4C82 /* HotkeyManager.swift */; };
+		8EAC877A90846EC3217ACFC1 /* HotkeyConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA8EA3BAD2F481C5412DFE4B /* HotkeyConfig.swift */; };
+		9EA68BB7688D5DA1C82B6FB3 /* TranslationState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82AF43640C101B88A36FE89A /* TranslationState.swift */; };
+		AB1A66AF8FF7286F3B546AF9 /* KeyRecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D426DE5DD5E7275EAF50AE2A /* KeyRecorderView.swift */; };
+		C1BF49926DCDD035AAD8BA17 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9863CAE4EAED0880EF73869A /* MenuBarView.swift */; };
+		C4DF5234BC4804E63D3D3830 /* TranslationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 473B351F9899E05986B59F0A /* TranslationView.swift */; };
+		CF68279E08DAC2A537FDE034 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 125EC641B7BCB3824F3F0776 /* AppDelegate.swift */; };
+		D881217E0F1EC53425AC19A0 /* TerjemahApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 291027BAE45DA236102825D6 /* TerjemahApp.swift */; };
+		D8BEE9353CD5E4D0F0EFBE91 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD15A50C784F4B2AE9E173E3 /* SettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		125EC641B7BCB3824F3F0776 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		291027BAE45DA236102825D6 /* TerjemahApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerjemahApp.swift; sourceTree = "<group>"; };
+		473B351F9899E05986B59F0A /* TranslationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationView.swift; sourceTree = "<group>"; };
+		59416CB5CE8F810D82CD4C82 /* HotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManager.swift; sourceTree = "<group>"; };
+		82AF43640C101B88A36FE89A /* TranslationState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationState.swift; sourceTree = "<group>"; };
+		9863CAE4EAED0880EF73869A /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		A26A48E52DA50B2477062ECF /* TranslationPopupController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationPopupController.swift; sourceTree = "<group>"; };
+		B25E82AFBFAE62576711F647 /* Terjemah.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Terjemah.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D426DE5DD5E7275EAF50AE2A /* KeyRecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyRecorderView.swift; sourceTree = "<group>"; };
+		DD15A50C784F4B2AE9E173E3 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E36E3D361B1E65DCBB0B75F0 /* ServerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerManager.swift; sourceTree = "<group>"; };
+		FA8EA3BAD2F481C5412DFE4B /* HotkeyConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyConfig.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		20C3D80916C6DB98462A0D59 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D426DE5DD5E7275EAF50AE2A /* KeyRecorderView.swift */,
+				9863CAE4EAED0880EF73869A /* MenuBarView.swift */,
+				DD15A50C784F4B2AE9E173E3 /* SettingsView.swift */,
+				473B351F9899E05986B59F0A /* TranslationView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		426121F4D7D50AC917F48DC4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B25E82AFBFAE62576711F647 /* Terjemah.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C34CBC4C0CDA3499553BD642 /* Terjemah */ = {
+			isa = PBXGroup;
+			children = (
+				125EC641B7BCB3824F3F0776 /* AppDelegate.swift */,
+				FA8EA3BAD2F481C5412DFE4B /* HotkeyConfig.swift */,
+				59416CB5CE8F810D82CD4C82 /* HotkeyManager.swift */,
+				E36E3D361B1E65DCBB0B75F0 /* ServerManager.swift */,
+				291027BAE45DA236102825D6 /* TerjemahApp.swift */,
+				A26A48E52DA50B2477062ECF /* TranslationPopupController.swift */,
+				82AF43640C101B88A36FE89A /* TranslationState.swift */,
+				20C3D80916C6DB98462A0D59 /* Views */,
+			);
+			name = Terjemah;
+			path = Sources/Terjemah;
+			sourceTree = "<group>";
+		};
+		E69EAF04C39D47FC1E931D2B = {
+			isa = PBXGroup;
+			children = (
+				C34CBC4C0CDA3499553BD642 /* Terjemah */,
+				426121F4D7D50AC917F48DC4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CC2B1C4F0163ECC75776A0B3 /* Terjemah */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 07B1C3F3B3E8F30EABAAA6AC /* Build configuration list for PBXNativeTarget "Terjemah" */;
+			buildPhases = (
+				408B288F042EFE0B292B0E8C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Terjemah;
+			packageProductDependencies = (
+			);
+			productName = Terjemah;
+			productReference = B25E82AFBFAE62576711F647 /* Terjemah.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F5D0083D11D2D264191195DB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = FA08A84F1BCBDA889F0282F3 /* Build configuration list for PBXProject "Terjemah" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E69EAF04C39D47FC1E931D2B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 426121F4D7D50AC917F48DC4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CC2B1C4F0163ECC75776A0B3 /* Terjemah */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		408B288F042EFE0B292B0E8C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF68279E08DAC2A537FDE034 /* AppDelegate.swift in Sources */,
+				8EAC877A90846EC3217ACFC1 /* HotkeyConfig.swift in Sources */,
+				86C892AD6272C252F3A04676 /* HotkeyManager.swift in Sources */,
+				AB1A66AF8FF7286F3B546AF9 /* KeyRecorderView.swift in Sources */,
+				C1BF49926DCDD035AAD8BA17 /* MenuBarView.swift in Sources */,
+				48F45CF5EAA6D0972C6237ED /* ServerManager.swift in Sources */,
+				D8BEE9353CD5E4D0F0EFBE91 /* SettingsView.swift in Sources */,
+				D881217E0F1EC53425AC19A0 /* TerjemahApp.swift in Sources */,
+				1F4ADDFD18B27AC87C52111F /* TranslationPopupController.swift in Sources */,
+				9EA68BB7688D5DA1C82B6FB3 /* TranslationState.swift in Sources */,
+				C4DF5234BC4804E63D3D3830 /* TranslationView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2765A9BBCBA521B9897A8D4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/Terjemah/Terjemah.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Sources/Terjemah/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.terjemah.app;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		57FAE1F7C0CB9EE9E206B587 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/Terjemah/Terjemah.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Sources/Terjemah/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.terjemah.app;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		6F5ECB961C9D3B2C4F877FCD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CF7FD59CFC4837406836D56D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		07B1C3F3B3E8F30EABAAA6AC /* Build configuration list for PBXNativeTarget "Terjemah" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57FAE1F7C0CB9EE9E206B587 /* Debug */,
+				2765A9BBCBA521B9897A8D4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FA08A84F1BCBDA889F0282F3 /* Build configuration list for PBXProject "Terjemah" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6F5ECB961C9D3B2C4F877FCD /* Debug */,
+				CF7FD59CFC4837406836D56D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F5D0083D11D2D264191195DB /* Project object */;
+}

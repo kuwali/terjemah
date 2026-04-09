@@ -1,0 +1,23 @@
+name: Terjemah
+options:
+  bundleIdPrefix: com.terjemah
+  deploymentTarget:
+    macOS: "13.0"
+
+targets:
+  Terjemah:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/Terjemah
+        excludes:
+          - "*.entitlements"
+          - "*.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.terjemah.app
+        MACOSX_DEPLOYMENT_TARGET: "13.0"
+        INFOPLIST_FILE: Sources/Terjemah/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Sources/Terjemah/Terjemah.entitlements
+        SWIFT_VERSION: "5.9"
+        ENABLE_HARDENED_RUNTIME: YES
